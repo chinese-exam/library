@@ -1,0 +1,3 @@
+[submodule "gaokao"]
+	path = gaokao
+	url = https://github.com/chinese-exam/gaokao.git
